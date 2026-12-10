@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intania 888 · พบกันใหม่ปีหน้า</title>
+  <meta name="description" content="ระบบ Intania 888 และ Intania Games ปิดให้บริการแล้วสำหรับปีนี้ พบกันใหม่ปีหน้า">
+  <meta name="theme-color" content="#080607">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/plex-thai-700-thai.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/plex-thai-400-thai.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    /* IBM Plex Sans Thai (SIL OFL 1.1, see /fonts/OFL.txt), self-hosted:
+       Thai and Latin subsets only, fetched per glyph range. */
+    @font-face {
+      font-family: "IBM Plex Sans Thai"; font-weight: 400; font-style: normal; font-display: swap;
+      src: url(/fonts/plex-thai-400-thai.woff2) format("woff2");
+      unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Thai"; font-weight: 400; font-style: normal; font-display: swap;
+      src: url(/fonts/plex-thai-400-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Thai"; font-weight: 700; font-style: normal; font-display: swap;
+      src: url(/fonts/plex-thai-700-thai.woff2) format("woff2");
+      unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans Thai"; font-weight: 700; font-style: normal; font-display: swap;
+      src: url(/fonts/plex-thai-700-latin.woff2) format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    :root {
+      --bg: #080607;
+      --ink: #f5eeee;
+      --muted: #a8979a;
+      --faint: #94858a;
+      --glow: #2b0a0f;
+      --red: #cf101f;
+      --line: #2a1417;
+      /* Two groups: the brand (logo + label) and the message (headline +
+         body). Space inside a group is tight; space between them is wide. */
+      --gap-group: clamp(3rem, 2.5rem + 2vw, 3.5rem);
+      --gap-tight: 1rem;
+      color-scheme: dark;
+    }
+    ::selection { background: var(--red); color: var(--ink); }
+    * { box-sizing: border-box; margin: 0; }
+    html {
+      min-height: 100%;
+      /* The glow sits on the root and never tiles, so tall content (short
+         landscape screens, 200% zoom) scrolls over one continuous field. */
+      background:
+        radial-gradient(60rem 40rem at 50% -10%, var(--glow) 0%, transparent 60%) no-repeat,
+        var(--bg);
+    }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      color: var(--ink);
+      font-family: "IBM Plex Sans Thai", "Noto Sans Thai", system-ui, -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem 1.25rem;
+      -webkit-font-smoothing: antialiased;
+    }
+    main, footer {
+      width: 100%;
+      max-width: 34rem;
+      text-align: center;
+    }
+    .logo { width: min(15rem, 70vw); height: auto; display: block; margin: 0 auto var(--gap-group); }
+    /* Thai has no spaces between words: each phrase stays whole and lines
+       break only between phrases, so no word splits across lines. */
+    .ph { white-space: nowrap; }
+    .product { font-size: 1rem; color: var(--muted); margin: calc(var(--gap-tight) - var(--gap-group)) 0 var(--gap-group); }
+    h1 {
+      font-size: clamp(2rem, 7vw, 3.1rem);
+      line-height: 1.15;
+      font-weight: 700;
+      letter-spacing: -.01em;
+      text-wrap: balance;
+    }
+    p.body {
+      margin: var(--gap-tight) auto 0;
+      font-size: clamp(1rem, .95rem + .25vw, 1.125rem);
+      max-width: 28rem;
+      line-height: 1.65;
+      color: var(--muted);
+      text-wrap: pretty;
+    }
+    hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem auto; width: 4rem; }
+    footer { font-size: .8rem; color: var(--faint); }
+    /* High-contrast themes repaint the page but not the image: keep the
+       white-and-gold logo on its own dark plate so it stays visible. */
+    @media (forced-colors: active) {
+      .logo { forced-color-adjust: none; background-color: var(--bg); padding: .75rem 1rem; border-radius: .25rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="/logo.svg" alt="Intania 888" width="177" height="42">
+    <p class="product" id="product" lang="en" hidden>Intania Games · Group War</p>
+    <h1><span class="ph">พบกันใหม่</span><wbr><span class="ph">ปีหน้า</span></h1>
+    <p class="body" id="body">
+      <span class="ph">ระบบปิดให้บริการแล้ว</span><wbr><span class="ph">สำหรับปีนี้</span>
+      <span class="ph">ขอบคุณทุกคน</span><wbr><span class="ph">ที่ร่วมสนุกด้วยกัน</span>
+    </p>
+    <hr>
+  </main>
+  <footer lang="en">Engineering Student Committee · Chulalongkorn University</footer>
+  <script>
+    // One deployment serves every domain; label the page for the domain visited.
+    if (/^groupwar/.test(location.hostname)) {
+      document.getElementById('product').hidden = false;
+      document.title = 'Intania Games · พบกันใหม่ปีหน้า';
+    }
+  </script>
+</body>
+</html>
